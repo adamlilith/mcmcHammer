@@ -7,12 +7,14 @@
 \usage{
 mc_compile_chain(model_dir)
 
-mc_compile_chains(model_dirs)
+mc_compile_chains(model_dirs, clip = TRUE)
 }
 \arguments{
 \item{model_dir}{Folder in which the model output is saved.}
 
 \item{model_dirs}{Folders in which output from multiple models is saved.}
+
+\item{clip}{Logical: If \code{TRUE} (default), the number of iterations in each chain will be limited to the smallest number of iterations across chains. If \code{FALSE}, then chains can have a different number of iterations, but no summary will be calculated.}
 }
 \value{
 An \code{mcmc} object.
